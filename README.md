@@ -1,11 +1,11 @@
-# 🖥️ PingLista
+# ServerStatus
 
-O **PingLista** é um mini utilitário em **Java** que realiza testes de conectividade (ping) em uma lista de servidores definida em um arquivo de texto (`servers.txt`).  
+O **ServerStatus** é um mini utilitário em **Java** que realiza testes de conectividade em uma lista de servidores definida em um arquivo de texto (`servers.txt`).  
 Ele ajuda administradores e técnicos a verificarem rapidamente se servidores estão **online** ou **offline**, evitando problemas futuros com indisponibilidade.
 
 ---
 
-## 🚀 Funcionalidade
+## Funcionalidade
 
 O programa lê um arquivo chamado `servers.txt`, onde cada linha deve conter:
 ```
@@ -29,19 +29,19 @@ Backup -> Online
 
 ---
 
-## ⚙️ Como usar
+## Como usar
 
-### 1️⃣ Pré-requisitos
+### 1 Pré-requisitos
 - Java 8 ou superior instalado  
 - O arquivo `servers.txt` deve estar no mesmo diretório do programa
 
-### 2️⃣ Compilação
+### 2 Compilação
 No terminal (ou CMD), execute:
 ```bash
 javac PingLista.java
 ```
 
-### 3️⃣ Execução
+### 3 Execução
 Depois, rode o programa:
 ```bash
 java PingLista
@@ -49,7 +49,7 @@ java PingLista
 
 ---
 
-## 🧩 Configurações
+##  Configurações
 
 - **Timeout padrão:** `3000 ms` (3 segundos)  
   Você pode ajustar esse valor no código:
@@ -59,7 +59,7 @@ java PingLista
 
 ---
 
-## 📂 Estrutura de arquivos
+## Estrutura de arquivos
 ```
 PingLista/
 │
@@ -70,7 +70,7 @@ PingLista/
 
 ---
 
-## 🧠 Como funciona
+## Como funciona
 
 1. Lê o arquivo `servers.txt` linha por linha.  
 2. Separa o **nome** e o **IP/host** usando `;` como delimitador.  
@@ -79,12 +79,12 @@ PingLista/
 
 ---
 
-## 🧑‍💻 Autor
+## Autor
 **Gustavo Miranda**  
 Projeto simples em Java para automatizar tarefas de infraestrutura.
 
 ---
 
-## 🪪 Licença
+## Licença
 Este projeto é de uso livre para fins educacionais e pessoais.  
 Sinta-se à vontade para modificar e adaptar conforme sua necessidade.
